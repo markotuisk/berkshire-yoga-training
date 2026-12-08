@@ -70,8 +70,14 @@ const BY_SLUG = {
     title: 'Pregnancy Yoga Training (CPD)',
     url: `${SITE}/yoga-teacher-training-course/cpd/pregnancy-yoga/`,
     summary: 'CPD for teaching yoga safely in pregnancy.',
-    details: ['Early Bird and Standard fees published on the course page.', 'On-site delivery in Berkshire.'],
-    startDate: '2027-03-06',
+    details: [
+      'Published studio days: Friday 10 to Sunday 12 September 2027, and Friday 24 to Sunday 26 September 2027.',
+      'The 2-hour self-study date is confirmed with the Academy.',
+      'Early Bird and Standard fees published on the course page.',
+      'On-site delivery in Berkshire.'
+    ],
+    startDate: '2027-09-10',
+    endDate: '2027-09-26',
     venue: 'Berkshire / Reading'
   },
   'yoga-nidra': {

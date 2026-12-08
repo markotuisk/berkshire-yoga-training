@@ -89,9 +89,8 @@
     {
       type: 'CPD',
       title: 'Pregnancy Yoga Training',
-      startDate: '2027-03-06',
-      endDate: '2027-03-14',
-      lastSignupDate: '2027-02-27',
+      startDate: '2027-09-10',
+      endDate: '2027-09-26',
       earlyBird: '£555',
       standard: '£610',
       hours: 50,
