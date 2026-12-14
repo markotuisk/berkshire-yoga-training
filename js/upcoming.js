@@ -44,20 +44,6 @@
   var UPCOMING_EVENTS = [
     {
       type: 'Open day',
-      title: 'Open Day | Foundation Training 200 hours',
-      startDate: '2026-11-21',
-      lastSignupDate: '2026-11-19',
-      free: true,
-      hours: 2,
-      hoursLabel: '2 hours',
-      href: 'yoga-teacher-training-course/200-hour-yoga-teacher-training/open-day/',
-      location: 'Berkshire and Reading',
-      format: 'In studio',
-      teacher: 'Raili Maripuu and Katia Major',
-      tone: 'gold'
-    },
-    {
-      type: 'Open day',
       title: 'Open Day | CPD Courses',
       startDate: '2027-02-06',
       lastSignupDate: '2027-02-04',

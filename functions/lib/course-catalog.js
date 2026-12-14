@@ -24,19 +24,19 @@ const BY_SLUG = {
     title: 'Foundation Training 200 hours',
     url: `${SITE}/yoga-teacher-training-course/200-hour-yoga-teacher-training/`,
     summary:
-      '200-hour teacher training across nine in-studio weekends in Berkshire and Reading, with supervised practice and self-study modules.',
+      '200-hour Foundation teacher training in twelve modules at Yoga Reading: 180 contact hours plus 20 non-contact hours.',
     details: [
-      'Cohort: 12 February to 14 November 2027',
-      'Format: nine weekend intensives · studio 09:30-17:00',
+      'Cohort: 12 February to 14 November 2027 (final weekend 13-14 November)',
+      'Format: 12 modules across ten training weekends · training days 09:30-17:00',
       'Fees: Early Bird £2,925 · Standard £3,250 (deposit 30%)',
-      'Lead faculty: Katia Major and Raili Maripuu (co-founders)',
-      'Location: Berkshire and Reading (venue in joining pack)'
+      'Lead teachers: Katia Major and Raili Maripuu, Senior Yoga Teachers',
+      'Venue: Yoga Reading, Reading'
     ],
     startDate: '2027-02-12',
     endDate: '2027-11-14',
     startTime: '09:30',
     endTime: '17:00',
-    venue: 'Berkshire / Reading (venue confirmed in joining pack)',
+    venue: 'Yoga Reading, Reading',
     locationLabel: 'Berkshire, Reading, United Kingdom'
   },
   'open-day-foundation': {
@@ -45,15 +45,11 @@ const BY_SLUG = {
     url: `${SITE}/yoga-teacher-training-course/200-hour-yoga-teacher-training/open-day/`,
     summary: 'Free 2-hour Open Day introducing the 200-hour Foundation Training pathway.',
     details: [
-      'Date: Saturday 21 November 2026',
-      'Time: 12:00-14:00',
+      'The Open Day on 21 November 2026 has taken place. No further date has been set.',
+      'We will contact you when the next Foundation Open Day is confirmed.',
       'Free to attend',
-      'Meet co-founders Katia Major and Raili Maripuu'
+      'Meet Katia Major and Raili Maripuu'
     ],
-    startDate: '2026-11-21',
-    endDate: '2026-11-21',
-    startTime: '12:00',
-    endTime: '14:00',
     venue: 'Berkshire / Reading (confirmed on registration)',
     locationLabel: 'Berkshire, Reading, United Kingdom'
   },
