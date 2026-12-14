@@ -73,11 +73,11 @@
     },
     {
       id: 'yulia-wind',
-      name: 'Yulia Wind',
-      role: 'Academy teacher',
+      name: 'Yulia Wind-Vorozhtsova',
+      role: 'Anatomy and yoga/Pilates teacher',
       location: 'Berkshire',
-      specialties: ['Foundation Training', 'CPD', 'Workshops'],
-      bio: 'Academy teacher supporting teacher-led programmes across Berkshire.',
+      specialties: ['Foundation Training', 'Pilates', 'Osteopathy', 'CPD', 'Workshops'],
+      bio: 'Osteopath and movement specialist with a multi-disciplinary approach, teaching anatomy, Pilates and yoga.',
       photo: '../assets/team/yulia-wind.jpg',
       photoFallback: '../assets/team/yulia-wind.svg',
       profileUrl: '../team/yulia-wind.html'

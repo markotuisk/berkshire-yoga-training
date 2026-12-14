@@ -5472,6 +5472,59 @@ body.lead-confirm-open {
   color: var(--muted);
 }
 
+/* Teacher qualification rows (add items as <li class="qual-item">) */
+.teacher-entity-prose h3 {
+  margin: 2rem 0 0.5rem;
+}
+
+.qual-list {
+  list-style: none;
+  margin: 0.5rem 0 1.5rem;
+  padding: 0;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
+.qual-item {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
+.qual-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.qual-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.4rem;
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+}
+
+.qual-details > div {
+  display: flex;
+  gap: 0.4rem;
+  align-items: baseline;
+}
+
+.qual-details dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.qual-details dd {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
 /* Teacher credentials / certificate downloads */
 .teacher-credentials {
   max-width: 58rem;
