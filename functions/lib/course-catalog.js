@@ -41,15 +41,19 @@ const BY_SLUG = {
   },
   'open-day-foundation': {
     slug: 'open-day-foundation',
-    title: 'Open Day | Foundation Training 200 hours',
+    title: 'Open Day | Foundation Training and CPD',
     url: `${SITE}/yoga-teacher-training-course/200-hour-yoga-teacher-training/open-day/`,
-    summary: 'Free 2-hour Open Day introducing the 200-hour Foundation Training pathway.',
+    summary: 'Free 2-hour Open Day covering Foundation Training and CPD courses.',
     details: [
-      'The Open Day on 21 November 2026 has taken place. No further date has been set.',
-      'We will contact you when the next Foundation Open Day is confirmed.',
+      'Saturday 5 June 2027, 12:00-2pm',
+      'Covers Foundation Training and CPD courses',
       'Free to attend',
-      'Meet Katia Major and Raili Maripuu'
+      'Meet Raili Maripuu and Katia Major'
     ],
+    startDate: '2027-06-05',
+    endDate: '2027-06-05',
+    startTime: '12:00',
+    endTime: '14:00',
     venue: 'Berkshire / Reading (confirmed on registration)',
     locationLabel: 'Berkshire, Reading, United Kingdom'
   },
@@ -57,8 +61,12 @@ const BY_SLUG = {
     slug: 'open-day-cpd',
     title: 'Open Day | CPD Courses',
     url: `${SITE}/yoga-teacher-training-course/cpd/open-day/`,
-    summary: 'Open Day for CPD pathways at Thames Wellness Academy.',
-    details: ['See the Open Day page for the next date and programme notes.'],
+    summary: 'Free 2-hour Open Day for CPD pathways at Thames Wellness Academy.',
+    details: [
+      'Saturday 6 February 2027',
+      'Free to attend',
+      'A combined Foundation Training and CPD Open Day follows on Saturday 5 June 2027, 12:00-2pm'
+    ],
     venue: 'Berkshire / Reading'
   },
   'pregnancy-yoga': {

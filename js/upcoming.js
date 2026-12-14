@@ -102,6 +102,22 @@
       tone: 'river'
     },
     {
+      type: 'Open day',
+      title: 'Open Day | Foundation Training and CPD',
+      startDate: '2027-06-05',
+      lastSignupDate: '2027-06-03',
+      free: true,
+      hours: 2,
+      hoursLabel: '2 hours',
+      startTime: '12:00',
+      endTime: '14:00',
+      href: 'yoga-teacher-training-course/200-hour-yoga-teacher-training/open-day/',
+      location: 'Berkshire and Reading',
+      format: 'In studio',
+      teacher: 'Raili Maripuu and Katia Major',
+      tone: 'gold'
+    },
+    {
       type: 'CPD',
       title: 'Functional Anatomy Training',
       startDate: '2027-06-20',

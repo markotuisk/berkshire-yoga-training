@@ -119,6 +119,7 @@ export function inferCourseSlug(text) {
   if (/pregnancy/.test(t)) return 'pregnancy-yoga';
   if (/nidra/.test(t)) return 'yoga-nidra';
   if (/anatomy/.test(t)) return 'functional-anatomy';
+  if (/open\s*day\s*\|\s*foundation/.test(t)) return 'open-day-foundation';
   if (/open\s*day.*cpd|cpd.*open\s*day/.test(t)) return 'open-day-cpd';
   if (/open\s*day/.test(t)) return 'open-day-foundation';
   if (/200|foundation/.test(t)) return 'foundation-200';

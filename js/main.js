@@ -1589,7 +1589,7 @@
     'functional-anatomy': 'Functional Anatomy Training',
     'yoga-nidra': 'Yoga Nidra Training',
     'soundbath': 'SoundBath Training',
-    'open-day-foundation': 'Open Day | Foundation Training 200 hours',
+    'open-day-foundation': 'Open Day | Foundation Training and CPD',
     'open-day-cpd': 'Open Day | CPD Courses',
     'cpd': 'CPD',
     'workshops': 'Workshops',
