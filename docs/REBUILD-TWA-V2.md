@@ -37,3 +37,7 @@ Homepage, About, Teachers, Contact, Apply, Privacy, FAQ, Testimonials, Journal l
 - Domain cutover plan for `thameswellnessacademy.co.uk`
 - Expand privacy policy legal copy
 - Optional: richer journal article bodies from pre-rebuild drafts
+
+## To do later
+
+- SoundBath Training (`/yoga-teacher-training-course/cpd/soundbath/`): needs proper working out around Sound Facilitator Training (course structure, naming, content, dates, fees). Deal with this later.
