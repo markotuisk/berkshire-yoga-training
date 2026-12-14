@@ -3683,12 +3683,6 @@ a.courses-catalog-chip:hover {
   border-radius: 0.7rem;
 }
 
-.journal-byline--partner img {
-  object-fit: contain;
-  background: var(--white);
-  padding: 0.15rem;
-}
-
 .journal-card-cover {
   position: absolute;
   inset: 0;
